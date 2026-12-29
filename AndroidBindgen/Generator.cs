@@ -587,7 +587,7 @@ public class Generator : IGenerator
     {
         sourceBuilder.AppendLine(
 /* lang=c#  */$$"""
-                namespace {{package.ToString().Replace("/", ".")}}
+                namespace {{package.ToString().Replace("/", ".").ToSafeIdentifier()}}
                 {
                 public static partial class BindingExtensions
                 {
